@@ -6,13 +6,13 @@
   "pipeline_complete": false,
   "pipeline_stages": [
     {
-      "name": "PMD Apex SAST",
-      "icon": "\ud83d\udee1\ufe0f",
+      "name": "npm Audit SCA",
+      "icon": "\ud83d\udce6",
       "status": "pass",
       "raw_status": "success",
       "pct": 100,
       "detail": "Completed successfully",
-      "updated_at": "2026-12-09T13:54:22.853810Z"
+      "updated_at": "2026-12-09T13:54:34.400288Z"
     }
   ],
   "findings": [],
@@ -24,6 +24,6 @@
     "low": 0,
     "info": 0
   },
-  "timestamp": "2026-12-09T13:54:22.853810Z",
-  "last_updated_by": "sast-pmd-apex"
+  "timestamp": "2026-12-09T13:54:34.400288Z",
+  "last_updated_by": "sca-npm-audit"
 }
