@@ -1,0 +1,19 @@
+{
+  "SchemaVersion": 2,
+  "Trivy": {
+    "Version": "0.77.0"
+  },
+  "ReportID": "01a260b5-39b9-7dd3-a807-faefe158c782",
+  "CreatedAt": "2026-12-10T16:06:59.257907738Z",
+  "ArtifactID": "sha256:5b2669a864afad4d719f22e737e59fd76912ac4376cc22281468804d87922628",
+  "ArtifactName": ".",
+  "ArtifactType": "repository",
+  "Metadata": {
+    "RepoURL": "https://github.com/ravinadh777/salesforce-devsecops-project",
+    "Branch": "main",
+    "Commit": "8ff327b03392bb4d5791eb9874eb5dfe86d1da31",
+    "CommitMsg": "Create update-dashboard.py",
+    "Author": "ravinadh777 \u003c68696881+ravinadh777@users.noreply.github.com\u003e",
+    "Committer": "GitHub \u003cnoreply@github.com\u003e"
+  }
+}
